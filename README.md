@@ -1,5 +1,7 @@
 # Tally: your groceries, priced in carbon
 
+**Live:** https://tally-carbon-receipt.vercel.app
+
 Snap a photo of a supermarket receipt. Tally reprints it line by line in **kilograms of CO2e**, shows where the footprint really comes from, and suggests realistic swaps. Tick a swap and the receipt reprints with the new total.
 
 ![Tally: a carbon receipt on a yellow shelf-tag background, with the basket total and swaps you can toggle](docs/tally-light.png)
